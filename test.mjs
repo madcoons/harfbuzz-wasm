@@ -1,4 +1,4 @@
-// Checks hb.wasm: it loads without imports, reports 8.3.1 and applies an old-style kern table.
+// Checks hb.wasm: it loads without imports, reports 15.0.0 and applies an old-style kern table.
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
@@ -6,8 +6,8 @@ const { instance } = await WebAssembly.instantiate(readFileSync(new URL("hb.wasm
 const hb = instance.exports;
 hb._initialize();
 
-const version = Buffer.from(hb.memory.buffer, hb.hb_version_string(), 5).toString();
-assert.equal(version, "8.3.1");
+const version = Buffer.from(hb.memory.buffer, hb.hb_version_string(), 6).toString();
+assert.equal(version, "15.0.0");
 
 const u16 = (...values) => {
   const bytes = Buffer.alloc(values.length * 2);

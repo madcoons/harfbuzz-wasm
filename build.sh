@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-HARFBUZZ_COMMIT=2b3631a866b3077d9d675caa4ec9010b342b5a7c # 8.3.1
+HARFBUZZ_COMMIT=35f656a1a2bab548ea7f54a6dd3fba2b09680d14 # 15.0.0
 EMSDK_IMAGE=emscripten/emsdk:7.0.5@sha256:b65cf3fb6a6737d45401458342164e1e5a1f20b5917bc4dc6c445bae6a0f10c1
 
 exports=(
@@ -22,7 +22,6 @@ exports=(
 leave_out=(
   HB_DISABLE_DEPRECATED HB_NO_ATEXIT HB_NO_ERRNO HB_NO_GETENV HB_NO_MMAP HB_NO_MT HB_NO_OPEN HB_NO_SETLOCALE
   HB_NO_BUFFER_MESSAGE HB_NO_BUFFER_SERIALIZE HB_NO_BUFFER_VERIFY
-  HB_NO_COLOR HB_NO_PAINT # marks a font has no positions for are then placed by its plain outlines
   HB_NO_MATH HB_NO_META HB_NO_METRICS HB_NO_NAME HB_NO_STYLE
 )
 

@@ -1,9 +1,8 @@
 # @madcoons/harfbuzz-wasm
 
-[HarfBuzz](https://github.com/harfbuzz/harfbuzz) 8.3.1 text shaping compiled to one `.wasm` file, with no
+[HarfBuzz](https://github.com/harfbuzz/harfbuzz) 15.0.0 text shaping compiled to one `.wasm` file, with no
 JavaScript wrapper and no imports. It keeps everything that affects shaping: the old `kern` table, GPOS and GSUB,
-AAT, variable fonts, CFF and every script. Color glyph tables are left out, so where a color font has no positions for
-its marks, they are placed by the plain outlines.
+AAT, variable fonts, CFF, color fonts and every script.
 
 > **Unofficial.** This is independent packaging; it isn't made or endorsed by the HarfBuzz authors.
 
@@ -11,7 +10,7 @@ its marks, they are placed by the plain outlines.
 
 ```json
 "dependencies": {
-  "@madcoons/harfbuzz-wasm": "https://github.com/madcoons/harfbuzz-wasm/releases/download/v8.3.1/madcoons-harfbuzz-wasm-8.3.1.tgz"
+  "@madcoons/harfbuzz-wasm": "https://github.com/madcoons/harfbuzz-wasm/releases/download/v15.0.0/madcoons-harfbuzz-wasm-15.0.0.tgz"
 }
 ```
 
