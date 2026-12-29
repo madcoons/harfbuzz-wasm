@@ -1,0 +1,22 @@
+{
+  "name": "@madcoons/harfbuzz-wasm",
+  "version": "8.3.1",
+  "description": "HarfBuzz 8.3.1 text shaping compiled to WebAssembly",
+  "license": "(MIT AND MIT-Modern-Variant)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/madcoons/harfbuzz-wasm.git"
+  },
+  "files": [
+    "hb.wasm",
+    "index.d.ts",
+    "COPYING"
+  ],
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts"
+    },
+    "./hb.wasm": "./hb.wasm"
+  }
+}
